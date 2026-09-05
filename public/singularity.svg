@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="700" viewBox="0 0 800 700" fill="none">
+  <defs>
+    <radialGradient id="halo"><stop offset=".3" stop-color="#428fea" stop-opacity="0"/><stop offset=".43" stop-color="#428fea" stop-opacity=".2"/><stop offset="1" stop-color="#428fea" stop-opacity="0"/></radialGradient>
+    <filter id="glow"><feGaussianBlur stdDeviation="8"/></filter>
+    <filter id="soft"><feGaussianBlur stdDeviation="2"/></filter>
+  </defs>
+  <circle cx="400" cy="350" r="320" fill="url(#halo)"/>
+  <g transform="rotate(-13 400 350)">
+    <ellipse cx="400" cy="350" rx="285" ry="46" stroke="#438eff" stroke-width="13" filter="url(#glow)"/>
+    <circle cx="400" cy="350" r="140" fill="#070d19"/>
+    <circle cx="400" cy="350" r="144" stroke="#5398f5" stroke-width="16" filter="url(#glow)"/>
+    <circle cx="400" cy="350" r="142" stroke="#c1e4ff" stroke-width="2"/>
+    <path d="M115 350c0 30 127 49 285 49s285-19 285-49" stroke="#6ab1fa" stroke-width="10" filter="url(#soft)"/>
+    <path d="M115 350c0 23 127 35 285 35s285-12 285-35" stroke="#a8d6ff" stroke-width="3"/>
+  </g>
+  <g fill="#a7c1e4"><circle cx="136" cy="173" r="1"/><circle cx="600" cy="110" r="1"/><circle cx="695" cy="480" r="1"/><circle cx="163" cy="533" r="1"/><circle cx="375" cy="95" r="1"/><circle cx="564" cy="582" r="1"/><circle cx="729" cy="240" r="1"/></g>
+</svg>
