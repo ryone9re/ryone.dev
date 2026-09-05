@@ -1,0 +1,5 @@
+# Astro と Wrangler が使うネイティブ依存のインストール処理を許可する。
+allowBuilds:
+  esbuild: true
+  sharp: true
+  workerd: true
