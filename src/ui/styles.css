@@ -140,6 +140,8 @@ button:disabled {
 
 .jp-stamp {
   display: inline-block;
+  flex-shrink: 0;
+  white-space: nowrap;
   padding: 2px 7px;
   font-size: 10px;
   letter-spacing: 0.16em;
@@ -510,15 +512,10 @@ button:disabled {
   font-weight: 400;
   font-size: 1.12em;
   letter-spacing: -0.02em;
-  background: linear-gradient(
-    98deg,
-    #ffffff 16%,
-    var(--cyan) 58%,
-    var(--crimson) 100%
-  );
-  -webkit-background-clip: text;
-  background-clip: text;
-  color: transparent;
+  color: var(--cyan);
+  text-shadow:
+    0 0 32px rgba(0, 240, 255, 0.42),
+    2px 0 0 rgba(255, 42, 75, 0.35);
 }
 
 .title-letter {
